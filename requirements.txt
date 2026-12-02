@@ -1,0 +1,27 @@
+# UCS547 – Accelerated Data Science (GPU Computing) Assignments
+# Install with: pip install -r requirements.txt
+#
+# Needs an NVIDIA GPU with the CUDA toolkit (nvcc) – Google Colab GPU runtimes include both.
+# RAPIDS and DALI packages are served from NVIDIA's package index:
+--extra-index-url https://pypi.nvidia.com
+
+# --- CPU baselines ---
+numpy
+pandas
+matplotlib
+scikit-learn
+xgboost
+
+# --- GPU computing ---
+numba
+cupy-cuda12x
+cudf-cu12
+cuml-cu12
+
+# --- Image pipelines (Assignment 5) ---
+opencv-python
+Pillow
+torch
+torchvision
+# The notebook installs the CUDA 11 build of DALI; use nvidia-dali-cuda120 on CUDA 12 systems
+nvidia-dali-cuda110
